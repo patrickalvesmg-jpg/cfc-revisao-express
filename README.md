@@ -28,8 +28,10 @@ Para o vídeo tocar dentro da página, o vídeo no YouTube precisa estar como P�
 - Aulas 1 a 6 gravadas, todas com material.
 - Aulas 7 a 11 são lives agendadas (30/11, 01/12, 02/12, 07/12 e 08/12), ainda sem material. A aula 9 (Reforma tributária e contabilidade pública, qua 02/12 às 20h) entrou em 27/11.
 - Aula 12: não entrou. Pelo padrão, seria a quarta 09/12, mas não veio link.
-- Publicada em 27/11 no repo público `patrickalvesmg-jpg/cfc-revisao-express` (a própria pasta é o repo: editar, commit e `git push`). Endereço: https://patrickalvesmg-jpg.github.io/cfc-revisao-express/
+- Publicada em 27/11 no repo público `patrickalvesmg-jpg/cfc-revisao-express` (a própria pasta é o repo: editar, commit e `git push`).
+- **Endereço: https://revisao.cfcacademy.com.br** (DNS e domínio no Pages configurados pelo lado deles em 27/11, com HTTPS forçado). O endereço github.io redireciona para ele. Com deploy por Actions, o domínio fica nas configurações do Pages, sem arquivo CNAME no repo.
 - Fora do Google: `noindex` no index.html e `robots.txt` bloqueando `/materiais/`.
-- Domínio revisao.cfcacademy.com.br: o DNS ainda não existe. Depois que criarem o CNAME `revisao` → `patrickalvesmg-jpg.github.io`, pôr o arquivo `CNAME` no repo + custom domain no Pages e ligar o HTTPS. Não pôr antes do DNS, porque o link do github.io passa a redirecionar para um endereço que não abre.
+- Celular (até 759 px): tudo centralizado, e a próxima aula tem um botão "Ver aula" ("Assistir agora" durante a live).
+- Para conferir se uma mudança subiu, use o endereço do domínio: o github.io ficou preso no cache e redireciona.
 
 Rodapé com "Este site não é o site oficial do Conselho Federal de Contabilidade (CFC)", igual às outras páginas.
