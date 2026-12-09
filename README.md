@@ -3,7 +3,7 @@
 Página de aulas (não é página de venda) com as lives da revisão. O vídeo toca dentro da própria página e cada aula tem o material de apoio em PDF.
 
 - `index.html`: a página inteira (HTML + CSS + JS, sem build).
-- `materiais/`: os PDFs. A "Lista 2 de questões" de Português é o mesmo arquivo nas aulas 2 e 5, porque os dois PDFs que vieram eram idênticos.
+- `materiais/`: os PDFs. A "Lista 2 de questões" de Português é o mesmo arquivo nas aulas 2 e 5, porque os dois PDFs que vieram eram idênticos. O mesmo vale para a "Lista 3", nas aulas 8 e 11 (em 09/12 veio de novo, idêntica).
 - `img/logo-cfc-academy-branco.svg`: logo copiado de `site-cfcacademy/metodo-3r-cfc/img/`.
 - `.github/workflows/deploy.yml`: publicação no GitHub Pages por Actions (igual ao grupo grátis).
 
@@ -27,7 +27,7 @@ Para o vídeo tocar dentro da página, o vídeo no YouTube precisa estar como P�
 
 - Aulas 1 a 6 gravadas, todas com material.
 - Aulas 7 a 11 são lives agendadas (30/11, 01/12, 02/12, 07/12 e 08/12), ainda sem material. A aula 9 (Reforma tributária e contabilidade pública, qua 02/12 às 20h) entrou em 27/11.
-- Aula 12: não entrou. Pelo padrão, seria a quarta 09/12, mas não veio link.
+- Aula 12 (Matemática financeira, prof. Claudinei Oliveira) entrou em 09/12. Não foi live: o vídeo foi publicado no canal na segunda 07/12 às 22h11, e é essa a data na lista. Com ela, as 12 aulas estão com vídeo e material.
 - Publicada em 27/11 no repo público `patrickalvesmg-jpg/cfc-revisao-express` (a própria pasta é o repo: editar, commit e `git push`).
 - **Endereço: https://revisao.cfcacademy.com.br** (DNS e domínio no Pages configurados pelo lado deles em 27/11, com HTTPS forçado). O endereço github.io redireciona para ele. Com deploy por Actions, o domínio fica nas configurações do Pages, sem arquivo CNAME no repo.
 - Fora do Google: `noindex` no index.html e `robots.txt` bloqueando `/materiais/`.
